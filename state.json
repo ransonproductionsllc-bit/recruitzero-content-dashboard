@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-27T09:00:00-05:00",
+  "updated_at": "2026-11-30T09:00:00-05:00",
   "sync": {
     "status": "connected",
     "discord_guild_id": "1553886101003837561",
@@ -11,6 +11,271 @@
     "dashboard_refresh_seconds": 60
   },
   "active_queue": [
+    {
+      "id": "ai-martech-topic-queue-2026-11-30",
+      "kind": "content",
+      "title": "AI marketing and martech topic approval queue",
+      "created_at": "2026-11-30T09:00:00-05:00",
+      "updated_at": "2026-11-30T09:00:00-05:00",
+      "status": "awaiting_topic_approval",
+      "stage": "topic_selection",
+      "topic_options": [
+        {
+          "option": 1,
+          "rank": 1,
+          "title": "Google has 3 days to give publishers AI search click data. It still hasn't.",
+          "event_date": "2026-12-03",
+          "proposed_hook": "The UK's Competition and Markets Authority gave Google until December 3 to provide publishers with AI Overviews and AI Mode click data, separated from organic results. That deadline is in three days. Google's Search Console AI report shows impressions. It doesn't show clicks or click-through rate. As of November 29, Google had nothing to announce. An anonymous source told Search Engine Roundtable that click data is 'coming in the coming weeks.' The clicks are what publishers need to decide whether to stay in Google's AI features or use the CMA-mandated opt-out that is already live.",
+          "marketer_angle": "Google has shown publishers how often their content appears in AI Overviews and AI Mode. It has not shown them whether those appearances actually send anyone to their sites. That click data is what determines whether being in AI search is worth the content investment — and whether pulling out of AI features via the CMA opt-out is the right call. Teams running SEO, GEO/AEO strategies, or publisher revenue models are making decisions with half the data they need. The compliance date creates a forcing function: if Google delivers click data this week, every content and revenue team at a UK-facing publisher will need to know how to read it. If it doesn't, that's also material — it means months more of impressions-only reporting from AI search.",
+          "why_it_passed": "CMA Publisher Conduct Requirement official documents (June 3, 2026 notice; Aug 3, 2026 interpretive notes). Google Search Console AI report (live; impressions only). SEJ Nov 29 (staff): Google says no AI click reporting news yet. SERoundtable Nov 29: Google plans to add click data 'in the coming weeks' per anonymous source. Digiday Nov 9: publisher perspective on opt-out decision and CMA relationship. CMA required metrics: impressions, clicks, CTR, referral data — per publisher, separate from organic results.",
+          "operational_impact_chain": "CMA compliance date Dec 3 requires Google to provide AI search click data to UK publishers -> Google's current AI report shows impressions only; AI clicks mixed into standard Performance report -> publishers cannot separate AI-referred sessions from organic sessions in Search Console -> without click/CTR data, publishers cannot assess whether AI search appearances drive monetizable traffic -> teams deciding whether to use the CMA opt-out (which removes content from AI features) have one of two required signals, not both -> if click data arrives Dec 3, SEO and GEO/AEO teams need to build a measurement framework around it immediately -> if Google delivers globally, it changes AEO measurement for every content team, not just UK publishers",
+          "scores": {
+            "relevance": 9,
+            "relevance_rationale": "Every team doing SEO, GEO/AEO, or publisher revenue planning has a present-tense measurement gap: AI search impressions visible, clicks invisible. The deadline makes this actionable this week.",
+            "topicality": 10,
+            "topicality_rationale": "Dec 3 compliance deadline is 3 days away from run date. Google has nothing to announce as of Nov 29. This is the most time-sensitive development in AI search measurement this week.",
+            "viral_potential": 9,
+            "viral_potential_rationale": "A major regulator imposing a data transparency deadline on Google AI search, with Google still silent on delivery 3 days out, is a concrete, verifiable practitioner story. Every content, SEO, and analytics team at a publisher will want to know what happens Dec 3.",
+            "total": 28
+          },
+          "confidence": "high",
+          "confidence_limitation": "Anonymous source for 'coming weeks' timing — Google has not confirmed. CMA compliance is UK-only; global rollout unconfirmed. Google's compliance report to CMA not due until Jan 3, 2027, so the degree of compliance may not be publicly confirmed before then. CMA is monitoring and has enforcement powers but has not indicated it will take immediate action on non-compliance.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "Nov 26 Option 2 covered Google AI Mode performance opacity for PAID advertisers (placement-level reporting gap for campaigns). This covers ORGANIC/publisher-side AI search measurement transparency under a regulatory mandate with a 3-day deadline — different data layer, different operator audience, regulatory forcing function that the paid-side story did not have."
+          },
+          "predicted_audience_response": "SEO leads, GEO/AEO practitioners, and content teams will check whether their Search Console shows AI search clicks on Dec 3. Publisher revenue and analytics leads will ask how to segment AI-referred sessions to understand monetization impact. Teams doing opt-out decisions will want to know whether click data changes the calculus.",
+          "materiality_gates": {
+            "material_event": "pass_cma_official_legal_requirement_dec3_compliance_date",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_cma_official_documents_plus_google_search_console_live_plus_sej_nov29_staff",
+            "availability_clarity": "pass_uk_only_confirmed_global_unconfirmed_page_level_march_2027",
+            "claim_discipline": "pass_anonymous_source_timing_flagged_google_no_announcement_noted",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_google_cooperative_made_optout_global_but_withheld_clicks_noted_ppa_unbundle_lobbying_noted",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "Google has not confirmed when or whether click data will appear in Search Console.",
+            "Anonymous source for 'coming weeks' cannot be verified.",
+            "CMA compliance is UK-only; Google has not confirmed global click data rollout.",
+            "CMA compliance report not due until Jan 3, 2027 — degree of Dec 3 compliance not publicly confirmed before then.",
+            "Reddit/X practitioner reaction to Dec 3 deadline not retrieved (opencli broken; credentials pending)."
+          ],
+          "sources": [
+            {
+              "type": "primary_regulatory_document",
+              "title": "CMA Publisher Conduct Requirement Notice (June 3, 2026)",
+              "url": "https://assets.publishing.service.gov.uk/media/6a1ec73a59fb7a60f827f64e/Publisher_CR_Notice.pdf",
+              "published": "2026-06-03"
+            },
+            {
+              "type": "primary_live_product",
+              "title": "Google Search Console Generative AI report (live; impressions only)",
+              "url": "https://search.google.com/search-console/",
+              "note": "Impressions visible; clicks and CTR absent as of Nov 30, 2026"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "Google Says No AI Click Reporting News Yet, Ahead Of UK Deadline | Search Engine Journal",
+              "url": "https://searchenginejournal.com/google-ai-click-reporting-uk-deadline/595663",
+              "published": "2026-11-29"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "As publishers await click data, Google's AI visibility push complicates the opt-out decision | Digiday",
+              "url": "https://digiday.com/media/as-publishers-await-click-data-googles-ai-visibility-push-complicates-the-opt-out-decision",
+              "author": "Sara Guaglione (staff)",
+              "published": "2026-11-09"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "option": 2,
+          "rank": 2,
+          "title": "Amazon and Google are changing how they count display impressions. After January, their CPMs will measure different things.",
+          "event_date": "2026-11-28",
+          "supporting_event_date_amazon": "2026-11-03",
+          "proposed_hook": "From January 1, Amazon will count a display impression only when the ad appears on screen. That will cut recorded impressions on Amazon store placements by about 63% on average — which means a $5 CPM becomes roughly $13.51 with no change in spend or delivery. Google follows on February 17 with a less strict standard: 'begin-to-render,' which counts an impression when the ad starts drawing on the device, not when it reaches the screen. After both changes, an Amazon CPM and a Google CPM will not be measuring the same thing. Digiday reported November 28 that six buyers are already working to amend their reporting methodologies and prepare clients for the numbers.",
+          "marketer_angle": "Display impression counts are about to reset at two of the largest ad platforms, on different definitions and six weeks apart. For any team managing display budgets across Amazon and Google, the operational question is not just 'why did my CPMs change' — it's how to explain to a client that the January Amazon CPM and the March Google CPM are both higher numbers representing the same underlying delivery, and that they still can't be compared to each other. The more fundamental question the change surfaces: when platforms count impressions differently, cross-platform reporting frameworks built on a shared denominator stop being valid. The first step before January is to establish baselines and document the methodology change before anyone presents Q4 vs. Q1 performance.",
+          "why_it_passed": "Amazon advertiser notice (undated; public via LinkedIn Nov 3, Luis Rijo PPC Land analysis Nov 3). Digiday Nov 28 staff reporting: six buyers amending reporting methodologies, noting client concern. Google AdSense/Ad Manager help page: begin-to-render transition Feb 17, 2027. PPC Land detailed analysis: Amazon on-screen vs. Google begin-to-render comparison. Amazon clarified billing unchanged per one secondary source; primary notice does not confirm billing change.",
+          "operational_impact_chain": "Amazon changes DVA display impression counting from download to on-screen (Jan 1, 2027) -> recorded impressions on Amazon store placements fall ~63% on average -> CPM appears to rise ~2.7x with no spend change -> Google changes AdSense/Ad Manager to begin-to-render (Feb 17, 2027) -> Amazon on-screen and Google begin-to-render count at different thresholds -> cross-platform CPM benchmarks invalid after both changes -> display buyers need to document methodology change and set new baselines before Jan 1 -> clients need to be briefed before they interpret rising CPMs as rising costs",
+          "scores": {
+            "relevance": 9,
+            "relevance_rationale": "Every display advertiser managing Amazon and Google campaigns has a present-tense reporting and client-briefing task: Jan 1 resets Amazon CPMs, Feb 17 resets Google CPMs, neither to the same standard.",
+            "topicality": 8,
+            "topicality_rationale": "Amazon notice Nov 3; Digiday buyer-reaction Nov 28 (primary window). Jan 1 is 32 days away. This is active planning territory for every media buyer managing display budgets.",
+            "viral_potential": 8,
+            "viral_potential_rationale": "A 63% impression drop that makes CPMs appear to nearly triple — in the same week a parallel Google change is confirmed on a different standard — is a concrete, verifiable, shareable number that every display buyer will want to verify in their own account.",
+            "total": 25
+          },
+          "confidence": "high",
+          "confidence_limitation": "Amazon's advertiser notice does not confirm whether billing changes alongside impression counts. Amazon testing claim (higher ROAS/lower CPA) lacks sample, methodology, or period. Google's begin-to-render change applies to AdSense and Ad Manager; DV360 and CM360 moved to begin-to-render in Nov 2025. Amazon's on-screen threshold not defined in terms of pixel coverage or duration.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "Nov 26 Option 1 covered ANA Q3 programmatic benchmark TrueCPM/CPM quality gap in CTV. This covers a platform methodology change creating cross-platform benchmark incompatibility in display — a different operational problem affecting all display advertisers on two of the largest retail and search platforms."
+          },
+          "predicted_audience_response": "Media buyers will check whether their January reporting templates account for the Amazon impression methodology change. Analytics leads will ask how to document the discontinuity so Q4 vs. Q1 performance comparisons are valid. Teams presenting January campaign reports to clients will prepare methodology briefings.",
+          "materiality_gates": {
+            "material_event": "pass_amazon_advertiser_notice_nov3_digiday_buyer_reaction_nov28",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_ppc_land_nov3_analysis_plus_amazon_advertiser_notice_plus_digiday_nov28_six_buyers",
+            "availability_clarity": "pass_amazon_jan1_google_feb17_both_documented",
+            "claim_discipline": "pass_billing_uncertainty_explicit_amazon_testing_claim_lacks_methodology",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_billing_uncertainty_noted_platforms_on_different_standards_noted",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "Amazon notice does not confirm whether billing changes alongside impression counts.",
+            "Amazon's on-screen threshold not defined — may differ from MRC viewability standard.",
+            "Amazon testing claim (higher ROAS/lower CPA) lacks sample and methodology.",
+            "Reddit/X practitioner discussion on impression change not retrieved this run.",
+            "Digiday Nov 28 buyer-reaction article accessed via search snippet only; full body not confirmed."
+          ],
+          "sources": [
+            {
+              "type": "independent_reporting_analysis",
+              "title": "Amazon drops off-screen ads from impression counts, expects 63% fewer | PPC Land",
+              "url": "https://ppc.land/amazon-drops-off-screen-ads-from-impression-counts-expects-63-fewer",
+              "author": "Luis Rijo",
+              "published": "2026-11-03"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "Media buyers grapple with incoming Amazon reporting changes | Digiday",
+              "url": "https://digiday.com/media-buying/media-buying-briefing-buyers-grapple-with-incoming-amazon-reporting-changes",
+              "published": "2026-11-28"
+            },
+            {
+              "type": "primary_documentation",
+              "title": "AdSense: Changes to impression counting starting February 17, 2027 | Google Help",
+              "url": "https://support.google.com/adsense/answer/16896667",
+              "published": "2026-09-01"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "option": 3,
+          "rank": 3,
+          "title": "Two regulators just said AI agents don't change the law. What they said next is what matters.",
+          "event_date": "2026-11-28",
+          "supporting_event_date": "2026-11-13",
+          "proposed_hook": "The UK's ICO published a 51-page report on November 13 on AI agents and advertising. Its headline finding: agentic AI creates no new data protection requirements. The ACCC said something similar on November 28, the busiest shopping day of the year, naming Meta Muse, ChatGPT Dots, and Google Tasks in the same breath. The existing rules apply. And the existing rules already require explicit consent before inferring health conditions, religious beliefs, or political views from a chatbot conversation — which is exactly what happens when an ad system reads prompts to target ads. No new law. Just the old law, applied to systems that can now infer things users never said.",
+          "marketer_angle": "Any advertiser using AI to manage campaigns or running customer-facing chatbots that inform targeting is already operating under existing GDPR and PECR requirements — the ICO is now spelling out what that means in practice. The specific finding that changes operational reality: inferring sensitive characteristics from chatbot prompts counts as special category data processing, requiring explicit consent, not just legitimate interest. That inference can happen even when the user never states the characteristic directly. For UK and EU advertisers using LLM-driven audience selection or chatbot-adjacent targeting, the question is whether their current consent framework covers what their AI systems can now infer — not just what users explicitly provide.",
+          "why_it_passed": "ICO AdTech 3.0 report (official PDF, ico.org.uk, Nov 13, 2026): 51 pages; existing law applied to agentic AI; special category inference finding. ACCC media release 128/26 (Nov 28, 2026): businesses liable for chatbot statements; named specific AI agents. PPC Land (Luis Rijo, Nov 28): covers ACCC guidance and adds audit finding — 14 of 29 AI products don't allow users to stop ad data sharing.",
+          "exception_note": "ICO report Nov 13 (17 days old, outside 14-day window); exception documented: ACCC Nov 28 guidance is a primary-window event that creates a multi-regulator cluster story; concept operationally current for any advertiser deploying AI agents in campaigns or chatbots",
+          "operational_impact_chain": "UK ICO clarifies agentic AI does not create new duties but specifies how existing GDPR/PECR applies -> chatbot ad targeting that infers sensitive characteristics requires explicit consent, not legitimate interest -> ACCC Nov 28: businesses liable for what chatbots say in commerce contexts; named live AI agents -> advertisers using LLM audience selection or chatbot-adjacent targeting must audit consent frameworks for inference scope -> advertising teams cannot delegate GDPR accountability to AI suppliers -> compliance gap: 14 of 29 AI products don't let users stop ad data sharing (parallel audit)",
+          "scores": {
+            "relevance": 8,
+            "relevance_rationale": "UK and EU advertisers using AI-driven audience selection or chatbot-based campaigns have a present-tense consent framework audit to perform. The inference scope is broader than most teams have accounted for.",
+            "topicality": 8,
+            "topicality_rationale": "ACCC Nov 28 guidance is a primary-window event; ICO Nov 13 is the regulatory anchor. Black Friday timing makes the named AI agents (Muse, ChatGPT Dots) immediately recognizable.",
+            "viral_potential": 8,
+            "viral_potential_rationale": "The finding that existing law already requires explicit consent before inferring a health condition from a chatbot prompt — without the user stating it — is a concrete, shareable implication that every compliance and martech team will want to review.",
+            "total": 24
+          },
+          "confidence": "high",
+          "confidence_limitation": "ICO guidance is non-binding regulatory clarification, not enforcement action. ACCC guidance is advisory, not regulation. No specific enforcement case cited by either regulator. Geographic scope: ICO applies UK GDPR/PECR; ACCC applies Australian Consumer Law. US advertisers face different requirements.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "Prior coverage addressed access governance (Walmart Agent Gateway Nov 24) and platform terms (Business Hub terms Nov 25). This covers the legal accountability layer for agentic advertising campaigns and chatbot-based targeting — who answers when AI makes an inference or error, and what consent is required before it can."
+          },
+          "predicted_audience_response": "Compliance and legal teams will check whether their GDPR/PECR consent framework covers AI-inferred characteristics, not just explicitly provided data. Marketing ops and campaign teams will ask whether their AI audience selection or chatbot-adjacent targeting requires explicit consent review. Advertisers using LLM-driven creative or audience tools will ask what their vendor contracts say about data use.",
+          "materiality_gates": {
+            "material_event": "pass_accc_nov28_primary_window_ico_nov13_cluster_anchor",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_ico_official_pdf_nov13_plus_accc_media_release_128_26_nov28_plus_ppcland_nov28",
+            "availability_clarity": "pass_both_live_non_binding_guidance_not_enforcement",
+            "claim_discipline": "pass_no_new_law_flagged_ico_non_binding_noted_accc_advisory_noted",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_no_new_law_acknowledged_inference_requirement_is_application_of_existing_standard",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "ICO guidance is non-binding; no enforcement action cited.",
+            "ACCC guidance is advisory, not regulation.",
+            "Geographic scope: ICO is UK; ACCC is Australia. US advertisers face different requirements.",
+            "Specific AI products named by ACCC (Muse, ChatGPT Dots, Google Tasks) are named for consumer awareness; direct GDPR implications apply only to UK/EU context.",
+            "Reddit/X practitioner reaction not retrieved."
+          ],
+          "sources": [
+            {
+              "type": "primary_regulatory_document",
+              "title": "AdTech 3.0: Online advertising in the age of LLMs and agentic AI | UK ICO",
+              "url": "https://ico.org.uk/media2/nt4jmexg/adtech-3-0-202611.pdf",
+              "published": "2026-11-13"
+            },
+            {
+              "type": "primary_regulatory_guidance",
+              "title": "ACCC media release 128/26 — AI shopping agents, Black Friday 2026 | ACCC",
+              "url": "https://www.accc.gov.au/media-release/128-26",
+              "published": "2026-11-28"
+            },
+            {
+              "type": "independent_reporting_analysis",
+              "title": "Regulators tell AI shopping agents to ask first as New York bans chatbot toys | PPC Land",
+              "url": "https://ppc.land/regulators-tell-ai-shopping-agents-to-ask-first-as-new-york-bans-chatbot-toys",
+              "author": "Luis Rijo",
+              "published": "2026-11-28"
+            }
+          ],
+          "selected": false
+        }
+      ],
+      "research": {
+        "source_cutoff": "2026-11-30T09:00:00-05:00",
+        "initial_window_start": "2026-11-27T00:00:00-05:00",
+        "overlap_start": "2026-11-26T00:00:00-05:00",
+        "discovery_window_hours": 72,
+        "discovery_window_expansion": "14-day window used for Option 3 (ICO AdTech 3.0 report, Nov 13 — 17 days); exception documented: ACCC Nov 28 creates multi-regulator cluster with primary-window anchor.",
+        "note": "Three concept-led options. Option 1 (CMA Dec 3 Google AI search click data deadline, 28/30) — primary-window topicality, regulatory forcing function 3 days out. Option 2 (Amazon/Google display impression methodology reset + cross-platform benchmark break, 25/30) — Amazon notice Nov 3, Digiday buyer reaction Nov 28 primary window, Jan 1 deadline. Option 3 (ICO/ACCC AI agent advertiser accountability cluster, 24/30) — ACCC Nov 28 primary window + ICO Nov 13 anchor. All three passed all eight materiality gates. Agent Reach channels: web operational; reddit opencli UPSTREAM_BROKEN, public-web/exa fallback used; twitter credentials pending.",
+        "event_ledger_path": "/home/ranson/.hermes/social-queue/research/2026-11-30-ai-martech-event-ledger.json",
+        "decision_journal_path": "/home/ranson/.hermes/social-queue/research/2026-11-30-ai-martech-event-ledger.json",
+        "reserve_candidate_count": 6,
+        "reserve_candidates": [
+          "IAB AI-Era Attribution Blueprint (Nov 12) — 18 days; passes all gates; strong reserve for thin primary window",
+          "Microsoft Advertising MCP capabilities expansion (Nov 27) — primary window; needs more primary documentation",
+          "Microsoft robots.txt __usage_ai-training token Dec 15 transition — resurface in Dec 1-8 window (imminent)",
+          "Amazon Branded Conversations (Jan 2027 launch) — resurface when imminent",
+          "Creator AI contract clauses (Digiday podcast Nov 24) — still needs primary documentation",
+          "SAP AI CX Report 93%/6% readiness gap (Nov 12) — vendor-authored; needs independent corroboration"
+        ],
+        "coverage_gaps": [
+          {"source": "Marketing Week", "status": "not_retrieved", "cutoff_advanced": false},
+          {"source": "CMSWire", "status": "not_retrieved", "cutoff_advanced": false},
+          {"source": "Axios Media Trends", "status": "member_only", "cutoff_advanced": false},
+          {"source": "EMARKETER", "status": "snippet_only", "cutoff_advanced": false},
+          {"source": "Harvard Business Review", "status": "paywall", "cutoff_advanced": false},
+          {"source": "The Information", "status": "paywall", "cutoff_advanced": false},
+          {"source": "Reddit (all subreddits)", "status": "public_web_fallback_opencli_broken", "cutoff_advanced": false},
+          {"source": "X/Twitter named users", "status": "credentials_pending", "cutoff_advanced": false}
+        ]
+      },
+      "topic": null,
+      "post": null,
+      "claim_evidence": null,
+      "assets": {
+        "cover_status": "not_authorized"
+      },
+      "performance": {
+        "tracking_status": "pending_topic_approval",
+        "publication_url": null,
+        "published_at": null,
+        "day_7": null,
+        "day_30": null
+      },
+      "events": [
+        {
+          "timestamp": "2026-11-30T09:00:00-05:00",
+          "type": "topic_queue_created",
+          "actor": "scheduled_research",
+          "detail": "Created exactly three concept-led AI marketing and martech topic options for Nov 30, 2026. Option 1 (CMA Dec 3 Google AI search click data deadline, 28/30) — primary-window regulatory forcing function. Option 2 (Amazon/Google display impression methodology reset + cross-platform benchmark break, 25/30) — Amazon notice Nov 3, Digiday buyer reaction Nov 28 primary window, Jan 1 deadline. Option 3 (ICO/ACCC AI agent advertiser accountability cluster, 24/30) — ACCC Nov 28 primary window + ICO Nov 13 anchor; 14-day window exception documented. All three passed all eight materiality gates."
+        }
+      ]
+    },
     {
       "id": "ai-martech-topic-queue-2026-11-27",
       "kind": "content",
