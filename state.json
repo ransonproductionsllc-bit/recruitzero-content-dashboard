@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-30T12:20:09-05:00",
+  "updated_at": "2026-12-01T09:00:00-05:00",
   "sync": {
     "status": "connected",
     "discord_guild_id": "1553886101003837561",
@@ -11,6 +11,307 @@
     "dashboard_refresh_seconds": 60
   },
   "active_queue": [
+    {
+      "id": "ai-martech-topic-queue-2026-12-01",
+      "kind": "content",
+      "title": "AI marketing and martech topic approval queue",
+      "created_at": "2026-12-01T09:00:00-05:00",
+      "updated_at": "2026-12-01T09:00:00-05:00",
+      "status": "awaiting_topic_approval",
+      "stage": "topic_selection",
+      "topic_options": [
+        {
+          "option": 1,
+          "rank": 1,
+          "title": "Your martech stack is priced for humans. AI agents are running on a meter. Most 2027 budgets don't reflect that yet.",
+          "event_date": "2026-11-30",
+          "supporting_event_date": "2026-12-01",
+          "proposed_hook": "Martech's share of the marketing budget hit a five-year low in 2026 — 19.4%, down from 26.6% in 2021 — even as 62% of CMOs say they plan to invest more, according to Gartner's CMO Spend Survey of 401 CMOs. The number is low partly because the buying model changed: 56% of CMOs shifted more of their martech budget toward consumption-based pricing this year. And half of the organizations that made that shift are now renegotiating contracts to avoid cost spikes. Today, Microsoft starts billing new Copilot Business seats on a usage meter for advanced agent work. The same pattern — flat seat price, variable agent bill — is playing out at every platform that added AI automation in 2026.",
+          "marketer_angle": "The 2027 martech budget planning cycle is running into a structural problem that seat-based budgeting wasn't built for. When an AI agent drafts the segment, runs the journey variant, or checks the campaign before launch, the person who used to hold that license may still have it — but the agent is now also billing on a meter. The martech budget line stays flat while a parallel consumption line starts running underneath it. The operational question is not just 'what do we cut' — it's whether the budget process itself can track what agents cost before the January invoice arrives.",
+          "why_it_passed": "Martech.org (Ana Mourão, staff, Nov 30) anchors the concept with Gartner 2026 CMO Spend Survey data (401 CMOs, Jun 25 release). Microsoft Copilot Credits billing starts Dec 1 for new CSP seats — Copilot Credits meter on advanced agent work alongside flat seat price. Gartner predicts 40% of enterprise SaaS moves to usage/agent/outcome pricing by 2030 (CIO.com cite). MarketScale coverage of Gartner data confirms consumption-based pricing models exceeding budget plans by 40% at Vertice. Gartner directly recommends: 'Monitor usage, renegotiate contracts and add controls to reduce cost volatility.'",
+          "operational_impact_chain": "Martech pricing shifts from seat-based to consumption-based at majority of enterprise platforms -> AI agents performing work previously done by licensed humans generate metered costs outside the seat budget line -> budget planning processes built for flat annual renewals cannot forecast variable agent consumption -> 56% of CMOs have already increased consumption-based allocation; half are continually renegotiating to avoid overruns -> Microsoft Copilot Credits billing starts Dec 1 for new seats, adding a metered line to the same Copilot license budget teams already track -> martech now 19.4% of budget (5-year low) while labor share rose to 24.5%, reflecting cost shifting from tools to people who govern AI -> marketing ops teams without named owners and ceilings on consumption contracts enter 2027 with no mechanism to flag overruns before finance notices",
+          "scores": {
+            "relevance": 9,
+            "relevance_rationale": "Every marketing ops team building a 2027 budget is in this situation now: seats priced for work agents are starting to do, consumption contracts that exceeded budgets for half of organizations using them, and no standard process for forecasting metered agent spend.",
+            "topicality": 9,
+            "topicality_rationale": "MarTech.org budget article Nov 30 (yesterday). Microsoft Copilot Credits billing starts Dec 1 (today). Budget season is at peak. Gartner CMO Spend Survey Jun 25 is the primary data source; MarTech Nov 30 article is the primary-window hook.",
+            "viral_potential": 8,
+            "viral_potential_rationale": "56% of CMOs increased consumption allocation while half renegotiate contracts to avoid overruns is a concrete, discussable operational tension. The specific Gartner finding that only 9% of CMOs rate their AI processes as fully optimized gives every practitioner a benchmark to react to.",
+            "total": 26
+          },
+          "confidence": "high",
+          "confidence_limitation": "Gartner CMO Spend Survey is Jun 25 (5+ months old); the Nov 30 MarTech article is the primary-window anchor that surfaces the data in budget-planning context. Microsoft Copilot Credits billing terms confirmed for new CSP seats Dec 1; existing subscriptions unaffected until renewal. The Gartner 40% SaaS shift prediction is a forecast, not a measured outcome.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "No prior RecruitZero coverage of consumption-based martech pricing shifts or the structural budget governance problem when seat-based work migrates to metered agent work. Prior coverage addressed individual platform changes (Business Hub terms, ChatGPT Ads mechanics) but not the systemic budget and governance infrastructure change."
+          },
+          "predicted_audience_response": "Marketing ops and FinOps teams will immediately audit their consumption-based contracts to check whether named owners and spending ceilings exist. CMOs building 2027 plans will re-examine whether the martech line is tracking both seats and agent consumption. Procurement leads will ask whether their contract terms include usage caps that marketing teams know about.",
+          "materiality_gates": {
+            "material_event": "pass_martech_nov30_staff_plus_microsoft_copilot_billing_dec1_plus_gartner_cmo_spend_survey",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_martech_staff_nov30_plus_gartner_cmo_survey_plus_microsoft_official_billing_documentation",
+            "availability_clarity": "pass_microsoft_billing_live_dec1_gartner_data_confirmed_consumption_pricing_affecting_majority_of_cmos",
+            "claim_discipline": "pass_gartner_survey_size_noted_forecast_vs_measured_distinguished_microsoft_existing_seat_exception_noted",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_flexibility_argument_for_consumption_noted_half_renegotiate_contracts_documented_as_counterpoint",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "Gartner CMO Spend Survey data is from June 25, 2026 — MarTech Nov 30 article is the primary-window hook surfacing it in budget planning context.",
+            "Microsoft Copilot Credits billing Dec 1 applies to new CSP seats only; existing subscriptions not immediately affected.",
+            "Gartner 40% SaaS shift to usage/agent/outcome pricing by 2030 is a forecast, not an observed outcome.",
+            "Reddit consumption-based martech query timed out; practitioner sentiment on agent billing not retrieved this run.",
+            "X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "independent_staff_editorial",
+              "title": "Your 2027 martech budget: What to cut and what to protect | Martech.org",
+              "url": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect",
+              "author": "Ana Mourão (staff)",
+              "published": "2026-11-30"
+            },
+            {
+              "type": "primary_research_survey",
+              "title": "CMO Spend in 2026: Redefining Marketing Investment Under Constraint | Gartner",
+              "url": "https://www.gartner.com/en/articles/cmo-spend",
+              "published": "2026-06-25"
+            },
+            {
+              "type": "independent_reporting_survey_coverage",
+              "title": "Gartner CMO Spend Survey: Budgets Reflect Increase in Consumption-Based Martech | Chief Marketer",
+              "url": "https://www.chiefmarketer.com/gartner-cmo-spend-survey-budgets-reflect-increase-in-consumption-based-martech-paid-media-spend/",
+              "published": "2026-06-24"
+            },
+            {
+              "type": "primary_billing_announcement",
+              "title": "Microsoft Turns On Copilot Usage Billing December 1 | Full On Consulting (official documentation summary)",
+              "url": "https://fullonconsulting.com/insights/microsoft-copilot-usage-billing-december",
+              "published": "2026-11-05",
+              "note": "Microsoft Copilot Credits metered billing confirmed for new CSP seats Dec 1"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "option": 2,
+          "rank": 2,
+          "title": "OpenAI is flipping ChatGPT Ads account access to 'allow' by default on December 9. Most marketing teams don't know where that setting lives.",
+          "event_date": "2026-11-24",
+          "proposed_hook": "On November 24, OpenAI emailed advertisers that starting December 9, approved partner apps will be allowed to connect to ChatGPT Ads accounts by default. The switch reverses the locked-down default introduced in September, when both access permissions launched as off. Advertisers who want to keep access off have until December 8 to reply to that email. No data moves automatically — an individual with account access still has to connect and authorize each app. But the person who controls the organization-level setting is a global admin in OpenAI's Admin Console, and being a ChatGPT Ads account admin does not automatically grant global admin rights.",
+          "marketer_angle": "ChatGPT Ads is building a third-party ecosystem — HubSpot, Shopify, and other approved partners need organization-level access to work in accounts. That is a reasonable product direction. The governance question it creates is whether the people who run advertising campaigns at an organization know who controls the organization-level defaults in OpenAI's Admin Console, and whether the IT and marketing teams have coordinated on this before the December 9 switch. As AI ad platforms scale, the administrative access model starts to matter: the same pattern that made Google Ads Manager Account structures important for large advertisers is now replicating at a new platform, with a new admin hierarchy that advertising teams may not have mapped yet.",
+          "why_it_passed": "BestMediaInfo (Nov 25) reviewed OpenAI's email directly. SEL (Anu Adegbola, Nov 25). TheKeyword.co (Nov 28). HackingDemand (Nov 25). Qwestyon (Nov 25). OpenAI Admin Console documentation confirms global admin controls external access. OPenAI HubSpot setup guide confirms access is 'off by default and remains off unless a global admin enables it' — which is the state being reversed Dec 9.",
+          "operational_impact_chain": "OpenAI flips ChatGPT Ads org-level external access default from off to on (Dec 9) -> approved partner apps can now initiate connections to ad accounts without an org-level admin approval step -> individual user authorization (per app) still required before data can be accessed -> global admin in OpenAI Admin Console controls the org-level setting — not necessarily the same person as the Ads account admin -> organizations without a clear IT-marketing handoff on OpenAI Admin Console ownership face an access governance gap -> agencies managing multiple client organizations each received a separate email and control separate org settings -> the December 9 date is an action window: reply to OpenAI email by Dec 8 to keep access off, or knowingly accept the new default",
+          "scores": {
+            "relevance": 8,
+            "relevance_rationale": "Any organization running ChatGPT Ads has an access governance decision to make by December 8 — and may not know who in their org controls the Admin Console setting.",
+            "topicality": 9,
+            "topicality_rationale": "Active opt-out deadline December 8 (7 days). Email sent November 24. First independent coverage November 25. Operational window is open now.",
+            "viral_potential": 7,
+            "viral_potential_rationale": "The disconnect between ChatGPT Ads account admins and global Admin Console admins is a recognizable organizational alignment problem. The 'this email requires a response by Dec 8' format creates practitioner sharing urgency.",
+            "total": 24
+          },
+          "confidence": "high",
+          "confidence_limitation": "OpenAI has not published a list of which apps are 'approved partner apps' covered by the Dec 9 change. The operational impact for organizations that do not use third-party ChatGPT Ads integrations is minimal. No data is automatically shared even after the default changes.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "Nov 25 (Option 3) covered OpenAI Business Hub terms governance (legal rights when signing up). Nov 27 (Option 1) covered ChatGPT Ads Manager Reach/Frequency reporting + B2B attribution gap. This covers a different layer: the external access default for the ads platform itself, and the Admin Console hierarchy that controls it."
+          },
+          "predicted_audience_response": "ChatGPT Ads account managers will check whether they received the Nov 24 email and whether they need to reply. Agencies will check each client org for the Admin Console setting. Marketing ops and IT teams will ask who in their org is the global admin for OpenAI.",
+          "materiality_gates": {
+            "material_event": "pass_openai_email_nov24_confirmed_multiple_independent_sources_opt_out_deadline_dec8",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_openai_email_reviewed_bestmediainfo_plus_multiple_independent_reporting",
+            "availability_clarity": "pass_dec9_default_flip_dec8_opt_out_deadline_confirmed",
+            "claim_discipline": "pass_no_auto_data_share_explicit_individual_authorization_still_required_noted",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_no_data_auto_shares_noted_approved_app_list_not_published_noted",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "OpenAI has not published a list of approved partner apps covered by the Dec 9 change.",
+            "Organizations that do not use third-party ChatGPT Ads integrations are minimally affected by the default change.",
+            "Individual authorization per app is still required; no campaign data moves automatically.",
+            "X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "primary_email_independent_review",
+              "title": "OpenAI to allow third-party access to ChatGPT Ads by default from December 9 | BestMediaInfo",
+              "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/openai-to-allow-third-party-access-to-chatgpt-ads-by-default-from-december-9-12839370",
+              "published": "2026-11-25"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "ChatGPT Ads to enable third-party partner app access by default | Search Engine Land",
+              "url": "https://searchengineland.com/chatgpt-ads-to-enable-third-party-partner-app-access-by-default-503031",
+              "author": "Anu Adegbola (staff)",
+              "published": "2026-11-25"
+            },
+            {
+              "type": "independent_reporting_detailed_analysis",
+              "title": "ChatGPT Ads Opens Accounts to Partner Apps by Default | TheKeyword.co",
+              "url": "https://www.thekeyword.co/news/chatgpt-ads-partner-app-access",
+              "published": "2026-11-28"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "option": 3,
+          "rank": 3,
+          "title": "Google just pre-announced a core update for the first time ever. That's not a gift — it's a CMA compliance obligation starting December 17.",
+          "event_date": "2026-11-24",
+          "proposed_hook": "On November 24, Google pre-announced the December 2026 core update on its Search Status Dashboard before it went live — a first in Google Search history. The update targets complex queries and personalized results. Google also launched a Search Ranking Transparency Hub consolidating ranking docs, notice timelines, and a feedback mechanism. The pre-announcement is not voluntary transparency: the UK Competition and Markets Authority's fair ranking conduct requirement enters force on December 17, requiring Google to give publishers 30 business days' notice before significant ranking changes where they could act to reduce impact, and 15 business days for others.",
+          "marketer_angle": "Publishers and SEO teams with UK traffic need to understand what this advance notice structure actually requires from them — not just that Google will give notice, but that Google's advance notice creates a planning window for responding to ranking changes before they roll out. The operational question is whether your team has a process for monitoring the Google Search Status Dashboard and acting on its advance notices before ranking changes affect your traffic. The December core update — now announced in advance — is the first real test of that process.",
+          "why_it_passed": "Google Search Status Dashboard (Nov 24): official pre-announcement. SEL Barry Schwartz (staff, Nov 24): first-ever pre-announced core update. SEJ Matt Southern (staff, Nov 24). CMA GOV.UK fair ranking conduct requirement (Jun 17 published, Aug 4 updated): 30-business-day minimum for significant changes where publishers can act, 15-business-day minimum for significant shifts. CMA requirements in force December 17. Google Search Ranking Transparency Hub launched alongside pre-announcement (Nov 24). New AI training controls documentation published simultaneously.",
+          "operational_impact_chain": "CMA fair ranking conduct requirement enters force Dec 17 -> Google must give 30 business days notice for significant changes where publishers can act, 15 business days for others -> Google pre-announced December core update Nov 24 as the first use of this mechanism -> publishers and SEO operators with UK traffic now have a formal advance notice window for significant ranking changes -> teams without a Search Status Dashboard monitoring process have no way to receive or act on these notices -> December core update is the operational test: teams that monitor the dashboard have weeks to run traffic analysis and prepare content adjustments before rollout -> the advance notice structure also creates a formal feedback mechanism: Google's new dashboard includes dedicated hashtags for site owners to report systemic issues",
+          "scores": {
+            "relevance": 8,
+            "relevance_rationale": "Publishers and SEO operators with UK traffic have a new compliance process to build; the December pre-announcement is the first real use case and requires monitoring infrastructure changes now.",
+            "topicality": 9,
+            "topicality_rationale": "Pre-announcement Nov 24 (7 days). CMA requirements in force Dec 17 (16 days). December core update imminent. Transparency Hub launched alongside.",
+            "viral_potential": 7,
+            "viral_potential_rationale": "First-ever pre-announced Google core update plus a regulatory forcing function behind it is a practitioner story; slightly narrower primary audience than platform-economics options.",
+            "total": 24
+          },
+          "confidence": "high",
+          "confidence_limitation": "Google's pre-announcement says December but no specific date. CMA minimum notice periods not yet binding (force Dec 17). Google has not published its own specific advance notice day counts. The 30 and 15 business day minimums are CMA requirements, not Google's stated commitments.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "Nov 30 Option 1 covered CMA Publisher Conduct Requirement on AI search click data (Dec 3 deadline) — that is the publisher data reporting track. This covers the ranking change advance notice track: a different CMA requirement, different operational audience (SEO/content teams vs. publisher analytics), different document, different enforcement timeline. Both involve CMA/Google compliance but on distinct operational tracks."
+          },
+          "predicted_audience_response": "SEO leads and content teams will add Google Search Status Dashboard monitoring to their workflow. Publishers with UK traffic will ask their legal/compliance teams whether the CMA advance notice structure creates any new reporting or response obligations. Analytics teams will ask how to set up alerts for dashboard pre-announcements.",
+          "materiality_gates": {
+            "material_event": "pass_first_ever_google_core_update_preannouncement_plus_cma_fair_ranking_cr_in_force_dec17",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_google_search_status_dashboard_plus_sel_sel_staff_nov24_plus_cma_govuk_cr_documentation",
+            "availability_clarity": "pass_hub_live_nov24_cma_in_force_dec17_december_core_update_incoming",
+            "claim_discipline": "pass_30_15_business_day_minimums_from_cma_docs_not_yet_binding_noted_google_own_commitments_not_published",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_minimums_not_binding_until_dec17_noted_google_voluntary_move_vs_regulatory_compulsion_noted",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "Google has not published its own specific advance notice timelines; the 30 and 15 business day minimums are CMA requirements.",
+            "CMA requirements not binding until December 17; the December pre-announcement is voluntary ahead of that date.",
+            "December core update date and rollout duration not specified.",
+            "No within-window Reddit discussion on the Search Ranking Transparency Hub retrieved.",
+            "X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "primary_official_dashboard",
+              "title": "Google Search Status Dashboard — December 2026 core update preannouncement | Google",
+              "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+              "published": "2026-11-24"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "Google preannounces December 2026 core update | Search Engine Land",
+              "url": "https://searchengineland.com/google-preannounced-the-december-2026-core-update-but-it-is-not-live-or-active-yet-502947",
+              "author": "Barry Schwartz (staff)",
+              "published": "2026-11-24"
+            },
+            {
+              "type": "primary_regulatory_document",
+              "title": "Google search fair ranking conduct requirement | CMA / GOV.UK",
+              "url": "https://www.gov.uk/find-digital-markets-measures/google-search-fair-ranking-conduct-requirement",
+              "published": "2026-06-17",
+              "updated": "2026-08-04"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "Google Documents Advance Notice For Significant Ranking Updates | Search Engine Journal",
+              "url": "https://www.searchenginejournal.com/google-documents-advance-notice-for-significant-ranking-updates/598773/",
+              "published": "2026-11-24"
+            }
+          ],
+          "selected": false
+        }
+      ],
+      "research": {
+        "source_cutoff": "2026-12-01T09:00:00-05:00",
+        "initial_window_start": "2026-11-28T00:00:00-05:00",
+        "overlap_start": "2026-11-27T00:00:00-05:00",
+        "discovery_window_hours": 72,
+        "discovery_window_expansion": null,
+        "note": "Three concept-led options, all within 72-hour primary window or 7-day secondary window. Option 1 (Consumption-based martech pricing / agent billing shift, 26/30) anchored by MarTech Nov 30 + Microsoft Dec 1 Copilot Credits. Option 2 (ChatGPT Ads third-party access default flip, 24/30) Nov 24 email / Dec 8 opt-out deadline. Option 3 (Google core update pre-announcement / CMA advance notice, 24/30) Nov 24. All three passed all eight materiality gates. Agent Reach: web/keenable/exa operational; reddit TIMEOUT on consumption query; twitter credentials_pending. CMA AI search click data deadline (Dec 3) from prior run was a live regulatory event; Google's answer is covered in AdExchanger Dec 1 roundup (anonymous source: click data 'coming in coming weeks') — not a new primary event, maintains prior-run coverage.",
+        "event_ledger_path": "/home/ranson/.hermes/social-queue/research/2026-12-01-ai-martech-event-ledger.json",
+        "decision_journal_path": "/home/ranson/.hermes/social-queue/research/2026-12-01-ai-martech-event-ledger.json",
+        "reserve_candidate_count": 4,
+        "reserve_candidates": [
+          "Microsoft Ad Messaging Guidelines API (Nov 23, 23/30) — passes all gates; use if any top 3 displaced",
+          "Microsoft robots.txt __usage_ai-training Dec 15 deadline — resurface in Dec 8-15 window",
+          "Amazon-Meta Muse negotiations (Nov 25) — ongoing; resurface if deal announced",
+          "CMA Dec 3 Google AI click data deadline follow-up — AdExchanger Dec 1 says 'coming in coming weeks' per anonymous source; not a new primary event"
+        ],
+        "coverage_gaps": [
+          {
+            "source": "Marketing Week",
+            "status": "not_retrieved",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "CMSWire",
+            "status": "not_retrieved",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "Axios Media Trends",
+            "status": "not_retrieved_member_only",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "EMARKETER",
+            "status": "snippet_only",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "Harvard Business Review",
+            "status": "paywall",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "The Information",
+            "status": "paywall",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "Reddit (r/adops, r/PPC, r/analytics, r/SEO, r/MarketingAutomation)",
+            "status": "public_web_operational_some_timeouts",
+            "cutoff_advanced": false,
+            "detail": "ChatGPT ads practitioner sentiment retrieved (r/PPC, Oct 2026). Consumption-based martech query timed out. No within-window posts found on the three final candidates."
+          },
+          {
+            "source": "X/Twitter named users",
+            "status": "credentials_pending",
+            "cutoff_advanced": false
+          }
+        ]
+      },
+      "topic": null,
+      "post": null,
+      "claim_evidence": null,
+      "assets": {
+        "cover_status": "not_authorized"
+      },
+      "performance": {
+        "tracking_status": "pending_topic_approval",
+        "publication_url": null,
+        "published_at": null,
+        "day_7": null,
+        "day_30": null
+      },
+      "events": [
+        {
+          "timestamp": "2026-12-01T09:00:00-05:00",
+          "type": "topic_queue_created",
+          "actor": "scheduled_research",
+          "detail": "Created exactly three concept-led AI marketing and martech topic options for Dec 1, 2026. Option 1 (Consumption-based martech pricing / agent billing shift, 26/30) — MarTech Nov 30 + Microsoft Copilot Credits Dec 1. Option 2 (ChatGPT Ads third-party access default flip / Admin Console governance, 24/30) — Nov 24 email, Dec 8 opt-out deadline. Option 3 (Google core update pre-announcement / CMA advance notice requirement, 24/30) — Nov 24. All three passed all eight materiality gates."
+        }
+      ]
+    },
     {
       "id": "ai-martech-topic-queue-2026-11-27",
       "kind": "content",
