@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T08:56:47-05:00",
+  "updated_at": "2026-12-03T09:00:00-05:00",
   "sync": {
     "status": "connected",
     "discord_guild_id": "1553886101003837561",
@@ -6014,6 +6014,313 @@
         "visual_inspection_notes": "The human creator-director is the clear focal point. Connected episode frames and derived clips flow to phone, laptop and television screens, communicating repeatable programming and reusable assets. The exact 1200x627 export has no readable accidental text, logos, watermarks, celebrity likenesses, malformed anatomy or crop defects.",
         "review_page_url": "https://ransonproductionsllc-bit.github.io/recruitzero-content-dashboard/review.html?id=ai-martech-topic-queue-2026-11-04"
       }
+    },
+    {
+      "id": "ai-martech-topic-queue-2026-12-03",
+      "kind": "content",
+      "title": "AI marketing and martech topic approval queue",
+      "created_at": "2026-12-03T09:00:00-05:00",
+      "updated_at": "2026-12-03T09:00:00-05:00",
+      "status": "awaiting_topic_approval",
+      "stage": "topic_selection",
+      "topic_options": [
+        {
+          "option": 1,
+          "rank": 1,
+          "title": "Google just handed publishers the number they've been asking for since AI search launched. The clicks are lower than anyone wanted to admit.",
+          "event_date": "2026-12-01",
+          "cma_deadline_date": "2026-12-03",
+          "proposed_hook": "On December 1, Google added clicks and click-through rate from AI Overviews and AI Mode to Search Console — globally, not just for UK publishers required by the CMA's December 3 deadline. Publishers have had AI impression counts since August 2026. The click counts arrived two days before Google was legally required to show them to UK sites. The number tells the story: 50% of sites with daily AI impressions see a higher CTR from AI features than from Search overall — but the other 50% are now looking at the actual volume for the first time, and the data also shows what AI features consumed without sending a click.",
+          "marketer_angle": "AI search measurement has been missing its most basic metric. Every publisher decision about whether to stay in AI features, optimize content for them, or file for the CMA's new opt-out without ranking penalty has been made without click data. That gap closes today. The operational question is now concrete: for each piece of content in AI features, is the CTR high enough to justify the production investment, or is the content being consumed without generating visits? The CMA's publisher conduct requirement also comes into force today, which means the page-level controls Google must offer by March 3, 2027 — including the ability to withhold content from AI features without being downranked — are now a legal obligation, not a roadmap item. Publishers and SEO teams managing UK traffic now have a framework where the data, the opt-out controls, and the regulatory enforcement mechanism are all in place together.",
+          "why_it_passed": "Google official blog announcement (Dec 1): clicks and CTR from AI Overviews and AI Mode now live globally in Search Console alongside impressions. CMA Publisher Conduct Requirement (Gov.UK, Jun 3 2026, updated Aug 4): comes into force Dec 3, 2026. CMA summary explicitly lists impressions, clicks, and CTR as required by Dec 3, with page-level controls due Mar 3, 2027. Search Engine Journal (Matt Southern, staff, Dec 3): confirms clicks and CTR in Search Console, AI query groups rolling out. Digiday (Sara Guaglione, staff, Dec 1): global rollout, anonymous publishing exec 'sign of good faith.' Best Media Info (Dec 2): confirms Dec 1 global rollout ahead of Dec 3 CMA deadline; UK-specific referral data for publisher analytics. Reddit r/SEO (active thread, 18h ago): practitioners reacting to click data arrival. Prior research context: Google's anonymous source said AI click data 'coming in coming weeks' (AdExchanger Dec 1 roundup). PPC Land (Nov 30) confirmed CMA deadline and enforcement mechanism.",
+          "operational_impact_chain": "Publishers had AI impression data since Aug 2026 but no click data -> Google delivers clicks and CTR Dec 1 globally -> publishers can now calculate CTR per piece of content in AI features -> informational content that was previously measured by impressions now has a click rate that can be compared with organic CTR -> CMA Publisher CR comes into force Dec 3 -> publishers with UK traffic now have a legal right to request opt-out from AI features without ranking penalty (directory-level now, page-level by Mar 3) -> content teams can run the actual trade-off: AI visibility that drives clicks vs. AI visibility that consumes content without sending traffic -> SEO leads must now build a workflow to monitor Search Console's AI report and act on advance notice from Google Search Status Dashboard (see also Nov 24 pre-announcement CMA fair ranking requirement) -> Google's first compliance report to CMA is due Jan 3, 2027",
+          "scores": {
+            "relevance": 10,
+            "relevance_rationale": "Every publisher, content team, and SEO operator managing any content in Google AI features now has a measurement gap filled. The CMA compliance event means the opt-out mechanism with no ranking penalty is also live. Direct operational change.",
+            "topicality": 9,
+            "topicality_rationale": "Data live Dec 1-2. CMA compliance date Dec 3 (today). Active r/SEO thread today. First time this metric has existed in Search Console. Highest topicality in this window.",
+            "viral_potential": 8,
+            "viral_potential_rationale": "50% of sites see higher CTR from AI features vs. organic is a discussable anchor statistic. The actual question — 'what does the data show for my site?' — drives immediate personal lookup behavior and sharing urgency.",
+            "total": 27
+          },
+          "confidence": "high",
+          "confidence_limitation": "Google's announcement does not explicitly mention the CMA as a driver. AI queries are aggregated across AI Overviews and AI Mode (not split). AI impression share metric is in buckets (0-20%, 20-40%), not precise numbers. UK referral data for publisher analytics systems is UK-specific only. Page-level opt-out controls not until March 3, 2027.",
+          "novelty": {
+            "result": "meaningful_advance",
+            "rationale": "Nov 24 Option 3 covered Google Search Ranking Transparency Hub and the CMA advance notice mechanism for ranking changes (fair ranking conduct requirement, Dec 17). This covers the complementary track: the publisher metrics conduct requirement (also CMA but different document, different deadline Dec 3, different operational audience). The two CMA tracks — publisher metrics and fair ranking advance notice — are now both active in the same week but serve different operational audiences and involve different data."
+          },
+          "predicted_audience_response": "Publishers and SEO ops teams will open Search Console to check their AI click data immediately. Content teams will run the CTR comparison to assess which AI-featured content is driving visits versus being consumed. UK publishers and agencies will start planning the directory-level opt-out workflow now that the mechanism is live. Analytics teams will ask how to connect AI Search Console clicks to their own analytics systems.",
+          "materiality_gates": {
+            "material_event": "pass_google_search_console_ai_clicks_live_globally_dec1_plus_cma_publisher_cr_in_force_dec3",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_google_official_blog_plus_cma_govuk_cr_summary_plus_sel_staff_plus_digiday_staff",
+            "availability_clarity": "pass_live_globally_dec1_clicks_and_ctr_in_sc_uk_referral_data_uk_only_page_level_controls_mar3",
+            "claim_discipline": "pass_50pct_ctr_stat_from_google_official_noted_uk_specific_referral_noted_no_query_data_noted",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_no_query_data_noted_aggregated_not_split_noted_google_does_not_mention_cma_motivation_noted",
+            "archive_novelty": "pass_meaningful_advance"
+          },
+          "coverage_limitations": [
+            "Google's announcement does not mention the CMA requirement as a driver.",
+            "AI click/impression data is aggregated across AI Overviews and AI Mode, not split by feature.",
+            "UK referral data for publisher analytics systems (server logs) is UK-specific only; not global.",
+            "Page-level controls for AI feature opt-out are not due until March 3, 2027.",
+            "No query dimension is included in AI click data.",
+            "X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "primary_official_announcement",
+              "title": "New Google Search updates for audience and AI insights | Google Blog",
+              "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+              "published": "2026-12-01"
+            },
+            {
+              "type": "primary_regulatory_document",
+              "title": "Google search publisher conduct requirement | CMA / GOV.UK",
+              "url": "https://www.gov.uk/find-digital-markets-measures/google-search-publisher-conduct-requirement",
+              "published": "2026-06-03",
+              "updated": "2026-08-04"
+            },
+            {
+              "type": "primary_regulatory_document_summary",
+              "title": "Publisher CR summary (PDF) | CMA",
+              "url": "https://assets.publishing.service.gov.uk/media/6a7195d7aec8358a34958bfa/Publisher_conduct_requirement_-_3_Aug_2026.pdf",
+              "published": "2026-08-04"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "Google Search Console Now Shows Clicks From AI Overviews & AI Mode | Search Engine Journal",
+              "url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547",
+              "author": "Matt Southern (staff)",
+              "published": "2026-12-03"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "Google expands AI search click data to publishers globally | Digiday",
+              "url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally",
+              "author": "Sara Guaglione (staff)",
+              "published": "2026-12-01"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "option": 2,
+          "rank": 2,
+          "title": "Apple built a blocklist of hundreds of identity and adtech vendors. No one outside Apple can verify if they're on it.",
+          "event_date": "2026-12-01",
+          "proposed_hook": "On December 1, Apple released the iOS 27.3 public beta. For the first time, WebKit no longer uses a hard-coded list of blocked vendors. Instead, it has a private, non-public list — reportedly containing vendors numbering in the low hundreds — that it checks dynamically. Any vendor could be added with no announcement and no appeal. For now, only the original five are actively blocked: Permutive, LiveRamp, ID5, Audigent, and The Trade Desk's UID2 framework. But the enforcement infrastructure changed: Apple can now scale the block to anyone on a private list, any time, with no advance notice.",
+          "marketer_angle": "The original iOS 27 blocks had a fixed list you could read in WebKit source code. That is no longer the case. The question for any marketing team running identity resolution, cross-site targeting, or first-party data enrichment through a third party is not just 'are we affected today?' — it's 'do we have visibility into whether a vendor in our stack is added to a private blocklist before we lose signal in Safari?' Safari represents roughly 30% of US browsing. Five vendors are blocked now. The same infrastructure can block hundreds more with no notice. IAB Tech Lab noted in October that Apple can block vendors remotely with no appeal mechanism available to the industry. The strategic question is what measurement fallbacks and contextual signal strategies a team has if a key identity provider is added to the list between now and when the full iOS 27.3 ships.",
+          "why_it_passed": "AdExchanger (James Hercher, staff, Dec 2): iOS 27.3 public beta switched from hard-coded to dynamic private list; three unnamed sources confirmed list in private GitHub repo numbering in the low hundreds; The Trade Desk ad domain removed from list (original block was error per Apple investigation). PPC Land (Dec 2): covers timeline and verifies five currently blocked vendors. IAB Tech Lab (Oct 13): stated Apple can block ad vendors remotely with no appeal. WebKit blog post (Oct 19): official 'Blocking Identity Resolution Infrastructure' explanation. analyticodigital.com: WebKit bug 324771 confirms adsrvr.org originally blocked.",
+          "operational_impact_chain": "WebKit switches from hard-coded blocked domains to private dynamic list in iOS 27.3 public beta (Dec 1) -> five identity vendors currently blocked; list reportedly contains hundreds more -> Apple can add vendors from private list to active enforcement with no advance notice, no public announcement -> any martech or identity vendor in that list is at risk of sudden Safari block -> marketing teams using identity resolution vendors (LiveRamp, ID5, UID2, CDPs, DMPs) have no independent mechanism to audit whether their vendor is on the list -> Safari represents ~30% of US browsing (StatCounter Sep 2026 cited by CMSWire) -> a sudden Safari block to a core identity vendor disrupts audience segments, retargeting pools, frequency capping, and cross-site attribution -> teams without server-side or contextual fallbacks for Safari traffic face an asymmetric risk: potential loss of signal without a warning they can operationalize",
+          "scores": {
+            "relevance": 9,
+            "relevance_rationale": "Every marketing team using third-party identity resolution, cross-site targeting, or first-party enrichment through external vendors faces an infrastructure risk that is now opaque and unappealable.",
+            "topicality": 8,
+            "topicality_rationale": "iOS 27.3 public beta Dec 1. AdExchanger staff reporting Dec 2. The switch from hard-coded to dynamic list is a new development that changes the risk model for any vendor in the martech identity stack.",
+            "viral_potential": 8,
+            "viral_potential_rationale": "'Apple can block your identity stack with no warning and no appeal' is a concrete, discussable threat. The gap between 'five blocked now' and 'hundreds on a private list' creates professional anxiety and sharing urgency.",
+            "total": 25
+          },
+          "confidence": "medium",
+          "confidence_limitation": "The claim about hundreds of vendors on the private list rests on three unnamed AdExchanger sources. Apple has not confirmed the list exists or its contents. Only the original five vendors are actively blocked in iOS 27.3 beta. The list may never expand beyond the original five for active blocking. IAB Tech Lab's 'no appeal' statement was made in October and predates the dynamic list development.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "No prior RecruitZero coverage of Apple's identity infrastructure blocking. Prior coverage has focused on Google measurement, OpenAI advertising structure, and attribution standards. The Apple identity vendor block is a distinct distribution and identity-stack infrastructure question."
+          },
+          "predicted_audience_response": "Programmatic ops and measurement teams will audit which identity vendors their stack uses that could appear on Apple's private list. Agency planners will ask how much of their Safari traffic uses identity-dependent targeting. Identity vendors not currently blocked will assess their exposure.",
+          "materiality_gates": {
+            "material_event": "pass_ios_273_public_beta_dec1_switches_from_hardcoded_to_dynamic_private_blocklist",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_adexchanger_staff_plus_webkit_public_code_plus_ppc_land_plus_iab_tech_lab_statement",
+            "availability_clarity": "pass_public_beta_dec1_full_rollout_timing_not_stated_five_currently_active_blocks_confirmed",
+            "claim_discipline": "pass_hundreds_claim_unnamed_sources_noted_active_blocks_still_five_noted",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_enforcement_could_remain_limited_to_original_5_noted_apple_no_public_confirmation_noted",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "Claim about hundreds of vendors on the private list rests on unnamed AdExchanger sources; Apple has not confirmed.",
+            "Only the original five vendors are actively blocked in the beta; the list may never expand beyond these.",
+            "Full iOS 27.3 release timeline not stated.",
+            "IAB Tech Lab 'no appeal' statement predates the dynamic list change.",
+            "X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "independent_staff_reporting",
+              "title": "WebKit Is Switching To A Secret Vendor Blocklist In The Latest Version Of iOS 27 | AdExchanger",
+              "url": "https://adexchanger.com/platforms/webkit-is-switching-to-a-secret-vendor-blocklist-in-the-latest-version-of-ios-27",
+              "author": "James Hercher (staff)",
+              "published": "2026-12-02"
+            },
+            {
+              "type": "independent_reporting_detailed",
+              "title": "Apple's iOS 27.3 beta hides which ad tech firms Safari blocks | PPC Land",
+              "url": "https://ppc.land/apples-ios-27-3-beta-hides-which-ad-tech-firms-safari-blocks-report-says/",
+              "published": "2026-12-02"
+            },
+            {
+              "type": "primary_platform_statement",
+              "title": "Blocking Identity Resolution Infrastructure | WebKit Blog",
+              "url": "https://webkit.org/blog/16401/blocking-identity-resolution-infrastructure/",
+              "published": "2026-10-19"
+            },
+            {
+              "type": "independent_trade_organization_statement",
+              "title": "Apple's WebKit Updates Mean Advertising's Future is Server-Side | IAB Tech Lab",
+              "url": "https://iabtechlab.com/apples-webkit-updates-mean-advertisings-future-is-server-side/",
+              "published": "2026-10-13"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "option": 3,
+          "rank": 3,
+          "title": "OpenAI just put a proactive shopping agent in every ChatGPT Plus account. Advertising in that surface has no rules yet.",
+          "event_date": "2026-12-02",
+          "proposed_hook": "On December 2, OpenAI rolled out dots — its proactive, always-on AI assistant — to every ChatGPT Plus account globally and expanded it to the EEA, UK, and Switzerland. Dots can monitor prices, track apartments, reorder essentials, and complete purchases through ChatGPT Wallet (US only, Amex/Chase/Mastercard/Visa partnerships) with biometric approval. It operates without being asked. When OpenAI was asked about advertising in dots, the company said it's 'focused on the organic experience before considering how ad placements could appear in a new surface like dots' — stopping short of ruling ads out.",
+          "marketer_angle": "Every channel that has become important to advertising went through a phase where brands competed to be recommended before the ad product existed. That is where dots is today. The structural question for brand and category teams is not whether to advertise in dots — there is no ad product to buy — but whether the product data, reviews, pricing, and availability that an AI agent considers when making a recommendation are optimized for how dots evaluates options. An agent that decides what to buy on a consumer's behalf is not responding to a search query. It is working from product context it already has. The teams whose products get recommended when dots is researching a purchase are the ones that made sure their product information was accessible, accurate, and structured before the ad auction existed. The commercial competition in agentic channels is partly a product-data infrastructure question, not just a media buying question.",
+          "why_it_passed": "OpenAI official announcement (Dec 2): dots to all Plus accounts globally, EEA/UK/Switzerland expansion, ChatGPT Wallet with Amex/Chase/Mastercard/Visa, 10,000+ plugins, Enterprise free through Jan 13 2027. Digiday (Krystal Scanlon, staff, Dec 2): 'hasn't ruled out ads,' OpenAI spokesperson confirms 'focused on organic experience,' dot data not used for ad targeting. ContentGrip (Dec 3): clarifies distribution vs. adoption distinction, no ad format confirmed. Debra Aho Williamson (Sonata Insights, independent analyst): 'fairly confident ads aimed at AI agents will start to emerge in 2027.' Exception noted: this is primarily a single-product event; qualifies per contract as a single-product exception that exposes a stack-independent operating change (product data optimization for agentic recommendation).",
+          "operational_impact_chain": "OpenAI dots rolls out to all Plus accounts globally Dec 2 -> proactive agent can research products, compare prices, and complete purchases without being prompted -> dots is not responding to search queries; it evaluates product options based on context, preferences, and what it can find -> brands that have not structured product data for AI-readable formats, accurate reviews, and competitive pricing have no paid mechanism to compensate for that gap today -> OpenAI has not announced an ad product for dots -> brand teams optimizing for GEO (generative engine optimization) have an action today: audit which signals dots uses to evaluate products in their category -> ChatGPT Wallet transaction data (Amex/Chase/Mastercard/Visa) means dots purchases will generate payment network data -> budget allocation question for 2027: what share of brand investment belongs in content/data optimization for AI recommendation vs. paid media channels where ad auctions already exist",
+          "scores": {
+            "relevance": 8,
+            "relevance_rationale": "Brand, category, and e-commerce teams need to understand what signals dots uses to evaluate product recommendations before an ad product exists, since the organic competitive position shapes the starting point for any future paid layer.",
+            "topicality": 8,
+            "topicality_rationale": "Live Dec 2. Official announcement plus Digiday staff reporting. First expansion of dots to global Plus accounts and to EEA/UK/Switzerland. Enterprise deadline (Jan 13, 2027) adds planning urgency.",
+            "viral_potential": 7,
+            "viral_potential_rationale": "'Advertising in dots has no rules yet' is a discussable tension. The 'organic competitive position before the auction exists' framing is recognizable to anyone who built SEO strategy before Google Ad Rank.",
+            "total": 23
+          },
+          "confidence": "medium",
+          "confidence_limitation": "No ad product exists in dots. No timeline for when one might. The 'product data optimization' operational angle is directional and partially speculative — OpenAI has not documented what signals dots uses to evaluate product suitability. ChatGPT Wallet is US-only. Enterprise free trial ends Jan 13, 2027; billing terms not fully stated. Single-product exception noted.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "Nov 24 Option 2 covered OpenAI Admin Console governance for ChatGPT Ads third-party access defaults. Nov 27 Option 1 covered ChatGPT Ads Manager Reach/Frequency reporting + B2B attribution gap. This covers a different surface (dots proactive agent) and a different operational question (product data optimization for agentic recommendation, not advertising mechanics in the existing ChatGPT Ads platform). Single-product exception noted."
+          },
+          "predicted_audience_response": "Brand and category managers will ask what signals dots uses to evaluate product recommendations. E-commerce and GEO teams will audit product data coverage and AI accessibility. Agencies will begin scoping product data optimization as an agentic channel readiness service.",
+          "materiality_gates": {
+            "material_event": "pass_dots_global_plus_rollout_dec2_official_openai_announcement",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_official_openai_announcement_plus_digiday_staff_reporting",
+            "availability_clarity": "pass_plus_pro_business_global_dec2_enterprise_free_jan13_wallet_us_only",
+            "claim_discipline": "pass_no_ad_product_exists_noted_no_official_signal_documentation_noted_operational_angle_directional",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_no_ad_product_means_no_operational_change_today_for_paid_teams_noted_organic_angle_speculative",
+            "archive_novelty": "pass_distinct_single_product_exception_noted"
+          },
+          "coverage_limitations": [
+            "No ad product exists in dots; the operational angle is forward-looking and partially speculative.",
+            "OpenAI has not documented what signals dots uses to evaluate product suitability.",
+            "ChatGPT Wallet is US-only.",
+            "Single-product exception noted per topic-selection contract.",
+            "X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "primary_official_announcement",
+              "title": "Bringing dots to more people in ChatGPT | OpenAI",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+              "published": "2026-12-02"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "OpenAI hasn't ruled out ads in 'dots', its always-on AI assistant | Digiday",
+              "url": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/",
+              "author": "Krystal Scanlon (staff)",
+              "published": "2026-12-02"
+            },
+            {
+              "type": "independent_reporting_analysis",
+              "title": "ChatGPT Dots expansion and the future of AI ads | ContentGrip",
+              "url": "https://www.contentgrip.com/openai-dots-plus-advertising/",
+              "published": "2026-12-03"
+            }
+          ],
+          "selected": false
+        }
+      ],
+      "research": {
+        "source_cutoff": "2026-12-03T09:00:00-05:00",
+        "initial_window_start": "2026-11-30T00:00:00-05:00",
+        "overlap_start": "2026-11-29T00:00:00-05:00",
+        "discovery_window_hours": 72,
+        "discovery_window_expansion": null,
+        "note": "Three options in primary 72-hour window. Option 1 (Google AI click data live globally / CMA Publisher CR in force, 27/30) anchored by Google blog Dec 1 + CMA effective date Dec 3. Option 2 (Apple WebKit dynamic private vendor blocklist, 25/30) AdExchanger staff Dec 2 + iOS 27.3 public beta Dec 1. Option 3 (OpenAI dots global rollout / proactive agent, 23/30) official OpenAI announcement Dec 2; single-product exception noted. All three passed all eight materiality gates. Agent Reach: reddit opencli UPSTREAM_BROKEN; public-web/exa fallback operational; active r/SEO thread on Google AI click data (18h ago); twitter credentials_pending. Marketing Week body not retrieved (snippets only). EMARKETER snippet only. Axios Media Trends member-only. HBR paywall. The Information paywall. Digiday+ (CTV cost/creator measurement) paywalled; bodies not retrieved.",
+        "event_ledger_path": "/home/ranson/.hermes/social-queue/research/2026-12-03-ai-martech-event-ledger.json",
+        "decision_journal_path": "/home/ranson/.hermes/social-queue/research/2026-12-03-ai-martech-event-ledger.json",
+        "reserve_candidate_count": 3,
+        "reserve_candidates": [
+          "Pennsylvania AI Deceptive Advertising Act deadline Dec 21 (from Dec 2 Option 2, cleared without approval — still 18 days away)",
+          "TTD Open Measurement MTA default change (from Dec 2 Option 1, cleared without approval — still materially current Dec 1 event)",
+          "Microsoft robots.txt AI grounding Dec 15 deadline — resurface Dec 8-15 window"
+        ],
+        "coverage_gaps": [
+          {
+            "source": "Marketing Week",
+            "status": "snippet_only_no_body",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "EMARKETER",
+            "status": "snippet_only",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "Axios Media Trends",
+            "status": "not_retrieved_member_only",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "Harvard Business Review",
+            "status": "paywall",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "The Information",
+            "status": "paywall",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "Digiday+ (CTV cost quality / creator measurement)",
+            "status": "paywall_bodies_not_retrieved",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "Reddit (all subreddits via opencli)",
+            "status": "UPSTREAM_BROKEN; public-web/exa fallback operational; active r/SEO thread on AI click data retrieved",
+            "cutoff_advanced": false
+          },
+          {
+            "source": "X/Twitter named users",
+            "status": "credentials_pending",
+            "cutoff_advanced": false
+          }
+        ]
+      },
+      "topic": null,
+      "post": null,
+      "claim_evidence": null,
+      "assets": {
+        "cover_status": "not_authorized"
+      },
+      "performance": {
+        "tracking_status": "pending_topic_approval",
+        "publication_url": null,
+        "published_at": null,
+        "day_7": null,
+        "day_30": null
+      },
+      "events": [
+        {
+          "timestamp": "2026-12-03T09:00:00-05:00",
+          "type": "topic_queue_created",
+          "actor": "scheduled_research",
+          "detail": "Created exactly three concept-led AI marketing and martech topic options for Dec 3, 2026. Option 1 (Google AI click data live globally / CMA Publisher CR in force Dec 3, 27/30) — Google blog Dec 1 + CMA effective date Dec 3. Option 2 (Apple WebKit dynamic private vendor blocklist in iOS 27.3, 25/30) — AdExchanger staff Dec 2 + iOS 27.3 public beta Dec 1. Option 3 (OpenAI dots global Plus rollout / proactive agent, 23/30, single-product exception noted) — official OpenAI announcement Dec 2. All three passed all eight materiality gates."
+        }
+      ]
     }
   ],
   "archive": [
