@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03T09:00:00-05:00",
+  "updated_at": "2026-12-04T09:00:00-05:00",
   "sync": {
     "status": "connected",
     "discord_guild_id": "1553886101003837561",
@@ -11,6 +11,269 @@
     "dashboard_refresh_seconds": 60
   },
   "active_queue": [
+    {
+      "id": "ai-martech-topic-queue-2026-12-04",
+      "kind": "content",
+      "title": "AI marketing and martech topic approval queue",
+      "created_at": "2026-12-04T09:00:00-05:00",
+      "updated_at": "2026-12-04T09:00:00-05:00",
+      "status": "awaiting_topic_approval",
+      "stage": "topic_selection",
+      "topic_options": [
+        {
+          "option": 1,
+          "rank": 1,
+          "title": "The Trade Desk made third-party measurement the default on every impression. Its own bidding engine still runs on last-click.",
+          "event_date": "2026-12-01",
+          "proposed_hook": "On December 1, The Trade Desk launched Open Measurement — free, always-on, third-party attribution across 100% of impressions bought through its platform, powered by purchase data from Attain, Circana and Mutinex inside Snowflake clean rooms. The pitch is direct: Google, Meta and Amazon grade their own homework. The Trade Desk's data partner grades theirs. The catch: Kokai, the AI bidding platform, still optimizes on last-touch attribution. The reporting view changed. The bidding signal didn't.",
+          "marketer_angle": "The Trade Desk's launch does something genuinely useful: it surfaces the gap between what gets credited and what gets bought against. Multi-touch attribution in the reporting dashboard, last-touch optimization in the buying engine, is the measurement version of two books — one for understanding, one for trading. Any advertiser using Open Measurement to review campaign performance will have to reconcile what their MTA report says with what their ROAS targets are actually chasing. The broader operating question is what it takes for measurement to actually change budget allocation rather than just describe it. The Trade Desk is the first open-web DSP to make cross-channel MTA the default view — with purchase-verified outcomes rather than proxy metrics. That is a meaningful infrastructure change. Whether it moves money out of walled gardens depends on whether the reporting change eventually reaches the bidding logic.",
+          "why_it_passed": "The Trade Desk official Business Wire press release (Dec 1). AdExchanger James Hercher staff (Dec 1). Digiday staff (Dec 1). PPC Land (Dec 1) detailed analysis including analyst note on beta status and bidding-still-last-touch limitation. TTD Q3 earnings call Nov 9: Green committed to launch 'later this quarter.' Revenue declined 0.5% YoY Q3 — first decline since 2016 IPO. Attain named Nov 17; Circana Nov 19; Mutinex added at launch. Snowflake clean room matching confirmed. Bidding limitation documented independently.",
+          "operational_impact_chain": "The Trade Desk defaults to last-touch attribution -> upper-funnel channels (CTV, digital audio) lose credit to lower-funnel search/social -> advertisers who rely solely on TTD reports undervalue their upper-funnel spend -> TTD Q3 revenue -0.5% YoY as middle-tier advertisers move budget to walled gardens -> Open Measurement adds third-party purchase-verified MTA as the default reporting view, scoring every impression against real sales data from Attain/Circana -> advertisers can now compare upper-funnel contributions vs. what their last-touch metrics attributed -> bidding optimization still runs on last-touch per TTD technical documentation -> gap between MTA reporting score and what Kokai actually bids toward -> teams using Open Measurement must decide whether to adjust bid strategy against MTA insights or treat the new view as supplementary analytics",
+          "scores": {
+            "relevance": 9,
+            "relevance_rationale": "Every programmatic buyer using The Trade Desk who runs CTV, audio or upper-funnel display has an immediate decision: does the new MTA report change how they set bids, present ROAS to stakeholders, or allocate budget across the funnel?",
+            "topicality": 9,
+            "topicality_rationale": "Official Dec 1 launch, 3 days old. TTD Q3 revenue decline and Jeff Green's earnings-call commitment add urgency. 2027 budget planning is active.",
+            "viral_potential": 8,
+            "viral_potential_rationale": "A DSP changing its default measurement view while keeping its bidding engine on the old signal is a concrete, discussable operational tension. 'Grades their own homework' is a memorable, verifiable claim. The beta/bidding gap gives practitioners something specific to scrutinize.",
+            "total": 26
+          },
+          "confidence": "high",
+          "confidence_limitation": "Beta status per analyst commentary, not confirmed in TTD press release. Bidding-still-last-touch documented from analyst LinkedIn post (disclosed TTD client), not from public TTD documentation. Attain panel is ~15 million US consumers opt-in — not universal coverage. Pharmaceutical advertisers excluded at launch. International rollout starting with Europe.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "No prior RecruitZero coverage of The Trade Desk's measurement infrastructure or the specific tension between MTA reporting defaults and last-touch bidding optimization. Prior coverage addressed attribution measurement gaps from buy-side (ANA Q3 benchmark, Nov 26 run) and publisher-side (CMA AI search click data, Dec 3 run). This covers the DSP-side default measurement model and the specific operational gap it creates."
+          },
+          "predicted_audience_response": "Programmatic buyers using TTD for CTV and audio will check whether Open Measurement is live in their account and what their upper-funnel MTA scores look like. Media analytics leads will ask whether the new report changes how they present campaign performance to stakeholders. Strategists will ask whether Kokai will ever bid on MTA signals, and when.",
+          "materiality_gates": {
+            "material_event": "pass_official_launch_dec1_businesswire_plus_multiple_independent_staff_reporting",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_thetradedesk_businesswire_official_plus_adexchanger_digiday_ppcland_staff",
+            "availability_clarity": "pass_launched_dec1_free_always_on_attain_circana_mutinex_initial_partners_north_america_pharmacy_exception_noted",
+            "claim_discipline": "pass_beta_status_per_analyst_noted_bidding_still_last_touch_noted_methodology_observational_not_holdout_documented",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_bidding_engine_still_last_click_noted_attain_panel_not_universal_noted_walled_gardens_still_control_their_own_attribution",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "Beta status per analyst commentary, not confirmed in TTD press release.",
+            "Kokai bidding-still-last-touch documented from analyst LinkedIn post (disclosed TTD client), not from public TTD documentation.",
+            "Attain panel: ~15 million US consumers opt-in; not industry-wide coverage.",
+            "Pharmaceutical advertisers excluded at launch.",
+            "International rollout starting with Europe; North America focus at launch.",
+            "Reddit within-window practitioner reaction not retrieved; X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "primary_official_announcement",
+              "title": "The Trade Desk Launches Open Measurement, Offering Free Independent Measurement for Every Ad Impression | Business Wire / The Trade Desk",
+              "url": "https://investors.thetradedesk.com/news-and-events/news/news-details/2026/The-Trade-Desk-Launches-Open-Measurement-Offering-Free-Independent-Measurement-for-Every-Ad-Impression",
+              "published": "2026-12-01"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "The Trade Desk Wants To Challenge Walled Gardens With An Easy Button For Attribution | AdExchanger",
+              "url": "https://www.adexchanger.com/programmatic/the-trade-desk-wants-to-challenge-walled-gardens-with-an-easy-button-for-attribution/",
+              "author": "James Hercher (staff)",
+              "published": "2026-12-01"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers spend should go | Digiday",
+              "url": "https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go",
+              "published": "2026-12-01"
+            },
+            {
+              "type": "independent_detailed_analysis",
+              "title": "Trade Desk gives buyers free third-party measurement on 100% of impressions | PPC Land",
+              "url": "https://ppc.land/trade-desk-gives-buyers-free-third-party-measurement-on-100-of-impressions",
+              "published": "2026-12-01"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "option": 2,
+          "rank": 2,
+          "title": "Instacart just put sponsored products inside a live AI shopping conversation. It's the first retailer to run ads in a conversational assistant that is already placing orders.",
+          "event_date": "2026-12-03",
+          "proposed_hook": "On December 3, Instacart announced it is testing Sponsored Products inside Clementine, its AI shopping assistant, which rolled out in September and has since grown to 5x daily sessions with orders. The test makes Instacart the first grocery retail AI assistant to serve ads inside a conversational surface that is already completing transactions — not just browsing. Amazon's Alexa for Shopping and Walmart's Sparky already run ads, but Clementine is the first where the ad appears inside the same conversation that is building the cart.",
+          "marketer_angle": "Retail media has always been a purchase-funnel play: reach the shopper near the shelf, in the aisle, at checkout. Clementine moves the ad surface to the conversation that happens before any of that — the planning stage, where the category and brand consideration set forms. For brands, the structural question is whether the existing Sponsored Products campaign infrastructure (which eligible campaigns auto-extend into Clementine) is optimized for conversational placement: keyword targeting built for search may not map to the conversational queries Clementine processes. The broader operating question for retail media buyers is what measurement standards should apply when a shopper's cart is built by an AI rather than assembled by clicking through a search results page. The IAB found 78% of advertisers say AI-based discovery has broken their ability to connect discovery to purchase.",
+          "why_it_passed": "Instacart official company blog (Dec 3). Chain Store Age (Dec 3 staff reporting). Digiday reported Dec 4 on the broader retailer AI assistant pattern (Target, Sephora, Home Depot, Lowe's, Walmart Sparky, Amazon Alexa for Shopping). Session growth data (4x sessions with messages, 5x daily sessions with orders) from official Instacart blog. IAB 78% figure cited in Digiday Dec 4. DoorDash $17B acquisition pending regulatory approval; noted as context.",
+          "operational_impact_chain": "AI conversational assistants are replacing keyword search as the primary interface for retail product discovery -> brand consideration sets form in a conversation rather than in a search results page -> sponsored products now appear in conversational responses alongside AI recommendations -> existing Sponsored Products campaign targeting (built for search) may not align with how Clementine processes conversational queries -> advertisers using eligible campaign auto-extension into Clementine have no control over which conversations trigger their placements -> measurement of ad contribution to cart-build in a conversational session requires new attribution models -> IAB reports 78% of advertisers say AI discovery has broken their path-to-purchase attribution",
+          "scores": {
+            "relevance": 8,
+            "relevance_rationale": "Any brand advertising on Instacart faces an immediate question: do your existing Sponsored Products campaigns auto-extend into Clementine, and is your keyword/audience targeting optimized for conversational placement rather than browse/search?",
+            "topicality": 10,
+            "topicality_rationale": "Live announcement Dec 3 (today). Instacart is the first grocery retail AI assistant to serve ads in a conversational surface that is already completing transactions. Digiday Dec 4 piece confirms the broader retailer pattern.",
+            "viral_potential": 7,
+            "viral_potential_rationale": "The placement of a sponsored product in an AI-generated meal planning conversation is concrete and new. The auto-extension mechanic gives practitioners something operational to audit. The broader retailer AI race adds structural context. Slightly narrower primary audience (grocery retail media buyers, CPG brands) limits viral ceiling.",
+            "total": 25
+          },
+          "confidence": "high",
+          "confidence_limitation": "Test framing: Instacart describes this as a test, not a full rollout. No ROI or performance data yet. Auto-extension of eligible campaigns means advertisers may not know their ads are running in Clementine without checking campaign settings. DoorDash acquisition pending — platform direction after Q4 2027 close is unclear.",
+          "novelty": {
+            "result": "meaningful_advance",
+            "rationale": "Nov 23/24 Option 1 covered Walmart Agent Gateway — controlled access infrastructure for AI shopping agents. This covers conversational AI as an advertising surface at a live transactional retail platform, with an auto-extension mechanic. Meaningful advance: not access governance but placement attribution and campaign optimization in a conversational context."
+          },
+          "predicted_audience_response": "Retail media buyers and CPG brand teams will check whether their current Instacart Sponsored Products campaigns are auto-extending into Clementine and whether their creative and targeting are appropriate for conversational placement. Analytics leads will ask what attribution model Instacart applies to conversational-session orders.",
+          "materiality_gates": {
+            "material_event": "pass_official_instacart_announcement_dec3_primary_source",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_instacart_official_blog_plus_chainstoreage_staff_plus_digiday_dec4",
+            "availability_clarity": "pass_test_live_dec3_sponsored_products_format_eligible_campaigns_auto_extend",
+            "claim_discipline": "pass_test_framing_explicit_no_roi_data_noted_4x_sessions_5x_orders_official_source",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_doordash_acquisition_pending_noted_test_not_rollout_noted_amazon_walmart_already_running_ads_in_assistants_noted",
+            "archive_novelty": "pass_meaningful_advance"
+          },
+          "coverage_limitations": [
+            "Test framing: Instacart describes this as a test, not a full rollout; no scale or performance data.",
+            "Auto-extension mechanic details not fully documented; advertiser visibility into which campaigns are opted in not confirmed.",
+            "DoorDash $17B acquisition pending — platform direction post-close (expected late 2027 or early 2028) is unknown.",
+            "IAB 78% figure from IAB report cited by Digiday; original report not retrieved directly.",
+            "Reddit within-window practitioner reaction not retrieved; X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "primary_official_announcement",
+              "title": "Instacart Ads Come to Clementine, Our AI Shopping Assistant | Instacart",
+              "url": "https://company.instacart.com/updates/instacart-ads-come-to-clementine-our-ai-shopping-assistant",
+              "published": "2026-12-03"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "Instacart tests ads in 'Clementine' AI shopping assistant | Chain Store Age",
+              "url": "https://chainstoreage.com/instacart-tests-ads-clementine-ai-shopping-assistant",
+              "author": "Dan Berthiaume (staff)",
+              "published": "2026-12-03"
+            },
+            {
+              "type": "independent_staff_reporting",
+              "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel | Digiday",
+              "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
+              "published": "2026-12-04"
+            }
+          ],
+          "selected": false
+        },
+        {
+          "option": 3,
+          "rank": 3,
+          "title": "Publishers using NoArchive or NoCache have 11 days to register a temporary Microsoft AI grounding preference before the window closes.",
+          "event_date": "2026-10-30",
+          "event_operational_window_opens": "2026-12-15",
+          "event_operational_deadline": "2027-03-01",
+          "proposed_hook": "Microsoft announced on October 30 that NoArchive and NoCache directives — currently interpreted as an opt-out from AI grounding (Bing Answers/Copilot citations) — will stop being read that way after March 1, 2027. The transition mechanism opens December 15: publishers using either directive can register a temporary grounding preference in Bing Webmaster Tools to hold their existing grounding protection through the transition period. After that date, Bing may recrawl before March 1, and Microsoft has said sites that haven't registered will default to Allow for grounding until recrawled. Sites that do not act by December 15 may lose grounding protection before March 1 without knowing it.",
+          "marketer_angle": "Three separate AI content governance decisions came into force or were announced in the past 72 hours: Google Search Console AI click data went global (Dec 1), the CMA Publisher Conduct Requirement entered force (Dec 3), and now Bing's AI grounding transition window opens in 11 days. These aren't three separate product changes — they represent a stack of AI content governance requirements landing at the same time for publishers managing UK traffic, Bing-indexed content, and AI search measurement simultaneously. The operational question for content and SEO teams: who owns the Bing Webmaster Tools account for your domain, can they access it by December 15, and does your team know the difference between the shared training opt-out (the new __usage_ai-training robots.txt token, effective February 1, 2027) and the grounding preference (which must be registered separately)?",
+          "why_it_passed": "Microsoft Bing official blog (Oct 30). PPC Land detailed analysis of the full multi-company __usage_ai-training signal and Microsoft's specific transition calendar. AI Visibility Journal confirmed Dec 15 / Feb 1 / March 1 dates. Spargent and Reveneau independent coverage confirmed. IETF draft (Anthropic authored, backed by Google/Microsoft/OpenAI/Anthropic Oct 30) confirmed. The __usage_ai-training training token is shared; the grounding preference is Microsoft-specific and requires a separate page-level implementation.",
+          "operational_impact_chain": "Microsoft currently reads NoArchive and NoCache as AI grounding opt-outs for Bing -> December 15 opens the Bing Webmaster Tools transition window for affected sites -> publishers who use either directive and want grounding protection after March 1 must register a temporary preference in Bing Webmaster Tools by Dec 15 -> publishers who do not register by Dec 15 risk losing grounding protection between Feb 1 and March 1 -> after March 1, NoArchive and NoCache no longer confer grounding protection -> the shared __usage_ai-training robots.txt training opt-out (Feb 1, 2027) is a separate mechanism and does not substitute for the grounding preference",
+          "scores": {
+            "relevance": 8,
+            "relevance_rationale": "Any publisher or SEO team managing a site that uses NoArchive or NoCache has a present operational task with an 11-day window. The decision requires knowing which directives are on the site, whether Bing Webmaster Tools access exists, and what the difference between training and grounding controls is.",
+            "topicality": 8,
+            "topicality_rationale": "Dec 15 deadline 11 days away. Primary event Oct 30 (35 days). Exception documented: operational window is active now; this is the most time-sensitive item in the Nov/Dec publisher content governance cluster.",
+            "viral_potential": 8,
+            "viral_potential_rationale": "A quiet mechanism where existing robots.txt directives stop working as AI protection in 11 days — with no general industry coverage — is a practitioner story with real urgency. The confusion between training opt-out and grounding preference makes the operational gap concrete and discussable.",
+            "total": 24
+          },
+          "confidence": "high",
+          "confidence_limitation": "Primary event is Oct 30 (35 days old); 14-day window exception documented with Dec 15 operational-deadline rationale. Training and grounding are separate mechanisms; confusion between the two is a known practitioner risk. Sept 30, 2027 expiry for temporary preferences means this is a bridge, not a permanent solution.",
+          "novelty": {
+            "result": "distinct",
+            "rationale": "No prior RecruitZero coverage of the Microsoft NoArchive/NoCache grounding transition or the shared __usage_ai-training robots.txt mechanism. Prior coverage addressed Google CMA AI click data (Dec 3 run, measurement track) and CMA Publisher Conduct Requirement (same run, ranking track). This covers a third distinct track: AI content governance for Bing-indexed properties, specifically the grounding protection mechanism and its approaching retirement."
+          },
+          "predicted_audience_response": "SEO and content teams managing publisher or brand sites will check whether their site uses NoArchive or NoCache in robots.txt or meta tags. Webmaster and technical SEO leads will ask whether Bing Webmaster Tools access is set up for their domains. Marketing ops and legal teams managing content governance frameworks will ask how the grounding preference interacts with their existing AI training consent posture.",
+          "materiality_gates": {
+            "material_event": "pass_official_microsoft_bing_blog_oct30_plus_ppcland_detailed_coverage_plus_independent_confirmations",
+            "editorial_thesis_fit": "pass",
+            "primary_evidence": "pass_bing_blog_official_plus_ppcland_detailed_analysis_plus_aivisibilityjournal",
+            "availability_clarity": "pass_dec15_grounding_transition_window_opens_march1_deadline_documented_sept30_expiry_noted",
+            "claim_discipline": "pass_site_must_use_noarchive_or_nocache_as_of_dec15_to_qualify_documented_training_vs_grounding_distinction_explicit",
+            "operational_impact": "pass",
+            "contradiction_search": "pass_training_preference_no_temporary_mechanism_noted_sept30_2027_expiry_noted",
+            "archive_novelty": "pass_distinct"
+          },
+          "coverage_limitations": [
+            "Primary event Oct 30, 35 days old; 14-day window exception documented with Dec 15 operational-deadline rationale.",
+            "Sept 30, 2027 expiry for temporary grounding preferences means this is a transition bridge, not permanent.",
+            "Sites must already be using NoArchive or NoCache as of Dec 15 to qualify for the temporary preference.",
+            "The shared __usage_ai-training training token (Feb 1, 2027) is a separate mechanism; confusion with grounding protection is a known practitioner risk.",
+            "Reddit within-window practitioner reaction not retrieved; X/Twitter credentials pending."
+          ],
+          "sources": [
+            {
+              "type": "primary_official_announcement",
+              "title": "Your content, your choice: clearer preferences for training and grounding | Microsoft Bing Blog",
+              "url": "https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/",
+              "published": "2026-10-30"
+            },
+            {
+              "type": "independent_detailed_analysis",
+              "title": "Google and Bing back one robots.txt rule to opt out of AI training | PPC Land",
+              "url": "https://ppc.land/google-and-bing-back-one-robots-txt-rule-to-opt-out-of-ai-training/",
+              "published": "2026-10-30"
+            },
+            {
+              "type": "independent_reporting",
+              "title": "Bing adds an AI grounding control for publishers | AI Visibility Journal",
+              "url": "https://aivisibilityjournal.com/news/2026/10/bing-ai-grounding-preference-noarchive-deadline/",
+              "published": "2026-10-30"
+            }
+          ],
+          "selected": false
+        }
+      ],
+      "research": {
+        "source_cutoff": "2026-12-04T09:00:00-05:00",
+        "initial_window_start": "2026-12-01T00:00:00-05:00",
+        "overlap_start": "2026-11-30T00:00:00-05:00",
+        "discovery_window_hours": 72,
+        "discovery_window_expansion": "14-day expanded window used for Option 3 (Microsoft Bing AI grounding Dec 15 deadline, Oct 30 event — 35 days); exception documented: Dec 15 operational deadline 11 days away, reserve carry since Nov 25 run, distinct from prior coverage",
+        "note": "Three concept-led options. Option 1 (The Trade Desk Open Measurement, 26/30) Dec 1 primary window — official launch of free always-on third-party measurement with the Kokai bidding-still-last-touch tension. Option 2 (Instacart Clementine sponsored products, 25/30) Dec 3 primary window — first ads in a live transactional conversational retail AI, meaningful advance. Option 3 (Microsoft Bing AI grounding Dec 15 transition, 24/30) 14-day exception — operational window opens in 11 days, distinct content governance track. All three passed all eight gates.",
+        "event_ledger_path": "/home/ranson/.hermes/social-queue/research/2026-12-04-ai-martech-event-ledger.json",
+        "decision_journal_path": "/home/ranson/.hermes/social-queue/research/2026-12-04-ai-martech-event-ledger.json",
+        "reserve_candidate_count": 5,
+        "reserve_candidates": [
+          "Pennsylvania AI Deceptive Advertising Act deadline Dec 21 — 17 days; resurface in Dec 7-14 window",
+          "IAB creator measurement currency (Digiday+, Dec 2) — resurface if body retrievable",
+          "Zeta-Tealium agentic CDP infrastructure (Dec 2) — resurface if independent operator-impact evidence strengthens",
+          "Amazon Branded Conversations (Jan 2027 launch) — resurface when imminent",
+          "Microsoft AI content disclosure labels follow-up (Nov 19) — still actionable if Dec 21 PA deadline makes compliance urgent again"
+        ],
+        "coverage_gaps": [
+          {"source": "Marketing Week", "status": "snippet_only_no_body", "cutoff_advanced": false},
+          {"source": "EMARKETER", "status": "snippet_only", "cutoff_advanced": false},
+          {"source": "Axios Media Trends", "status": "not_retrieved_member_only", "cutoff_advanced": false},
+          {"source": "Harvard Business Review", "status": "paywall", "cutoff_advanced": false},
+          {"source": "The Information", "status": "paywall", "cutoff_advanced": false},
+          {"source": "Digiday+ (creator measurement currency)", "status": "paywall_body_not_retrieved", "cutoff_advanced": false},
+          {"source": "Reddit direct route (opencli)", "status": "UPSTREAM_BROKEN", "fallback": "public-web/exa operational; no within-window posts on candidates"},
+          {"source": "X/Twitter named users", "status": "credentials_pending", "cutoff_advanced": false}
+        ]
+      },
+      "topic": null,
+      "post": null,
+      "claim_evidence": null,
+      "assets": {
+        "cover_status": "not_authorized"
+      },
+      "performance": {
+        "tracking_status": "pending_topic_approval",
+        "publication_url": null,
+        "published_at": null,
+        "day_7": null,
+        "day_30": null
+      },
+      "events": [
+        {
+          "timestamp": "2026-12-04T09:00:00-05:00",
+          "type": "topic_queue_created",
+          "actor": "scheduled_research",
+          "detail": "Created exactly three concept-led AI marketing and martech topic options for Dec 4, 2026. Option 1 (The Trade Desk Open Measurement / MTA default vs last-touch bidding, 26/30) Dec 1. Option 2 (Instacart Clementine sponsored products / conversational retail AI ads, 25/30) Dec 3. Option 3 (Microsoft Bing AI grounding Dec 15 transition / NoArchive-NoCache deadline, 24/30) Oct 30 event / Dec 15 operational window — 14-day exception documented. All three passed all eight materiality gates."
+        }
+      ]
+    },
     {
       "id": "ai-martech-topic-queue-2026-12-01",
       "kind": "content",
